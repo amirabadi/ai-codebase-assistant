@@ -1,0 +1,4 @@
+[repo_path]
+path='./data/raw'
+[chromadb]
+path='./src/chroma_db'

@@ -9,7 +9,3 @@ class TomlReader:
     def read_file(self):
         value_file = toml.load(self.path_file)
         return value_file
-
-# if __name__ == "__main__":
-#     t = TomlReader()
-#     print(t.read_file())
